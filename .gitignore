@@ -1,0 +1,6 @@
+/.env
+/downloads
+/shoe_ai_bot.session
+/shoe_ai_bot.session-journal
+/shop.db
+/__pycache__
